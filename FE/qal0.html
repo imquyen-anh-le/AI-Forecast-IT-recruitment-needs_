@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Recruitment Forecast - Dự báo Tuyển dụng IT</title>
+    <link rel="stylesheet" href="./fontawesome-free-6.6.0-web/css/all.css">
+    <link rel="stylesheet" href="./qal.css">
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.0/chart.umd.min.js"></script>
+</head>
+<body>
+    <div class="bg-animation">
+        <div class="gradient-blob blob-1"></div>
+        <div class="gradient-blob blob-2"></div>
+        <div class="gradient-blob blob-3"></div>
+    </div>
+    <div class="grid-pattern"></div>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">
+                <div class="logo-icon">
+                    <i class="fa-solid fa-brain"></i>
+                </div>
+                <span>AI Hamii</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#" class="nav-link">Dashboard</a></li>
+                <li><a href="#" class="nav-link">Dự báo</a></li>
+                <li><a href="#" class="nav-link">Phân tích</a></li>
+                <li><a href="#" class="nav-link">Báo cáo</a></li>
+            </ul>
+            <button class="nav-cta">Bắt đầu ngay →</button>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-badge">
+            <span class="badge-dot"></span>
+            <span>Jobs data is taken from <a href="https://www.topcv.vn/" style="color:green; text-decoration: none; font-weight : 600">TopCV</a> & made by quyenanhle n hmy2912</span>
+        </div>
+        <h1 class="hero-title">
+            Dự báo Nhu cầu<br>
+            <span class="gradient-text">Tuyển dụng IT</span><br>
+            với AI
+        </h1>
+        <p class="hero-subtitle">
+            Phân tích dữ liệu thị trường, dự đoán xu hướng tuyển dụng và đưa ra quyết định thông minh với công nghệ AI tiên tiến
+        </p>
+        <div class="hero-actions">
+            <button class="btn btn-primary">
+                 Dự báo ngay
+            </button>
+        </div>
+    </section>
+
+    <!-- Main Content -->
+    <div class="container">
+        <!-- AI Control Panel -->
+        <div class="control-panel">
+            <div class="panel-header">
+                <h2 class="panel-title">
+                    🟢 Bảng điều khiển AI
+                </h2>
+                <div class="ai-indicator">
+                    <span class="ai-dot"></span>
+                    <span>Model đang hoạt động</span>
+                </div>
+            </div>
+            <div class="controls-grid">
+                <div class="control-item">
+                    <label class="control-label">Ngành nghề</label>
+                    <select class="control-select" id="industrySelect">
+                        <option>Backend Development</option>
+                        <option>Frontend Development</option>
+                        <option>Mobile Development</option>
+                        <option>AI/Machine Learning</option>
+                        <option>DevOps</option>
+                    </select>
+                </div>
+                <div class="control-item">
+                    <label class="control-label">Khu vực</label>
+                    <select class="control-select" id="regionSelect">
+                        <option>Toàn quốc</option>
+                        <option>Hà Nội</option>
+                        <option>Hồ Chí Minh</option>
+                        <option>Đà Nẵng</option>
+                    </select>
+                </div>
+                <div class="control-item">
+                    <label class="control-label">Khoảng thời gian dự báo</label>
+                    <select class="control-select" id="timeframeSelect">
+                        <option>1 tháng</option>
+                        <option>3 tháng</option>
+                        <option selected>6 tháng</option>
+                        <option>1 năm</option>
+                    </select>
+                </div>
+                <div class="control-item">
+                    <label class="control-label">Độ chính xác model</label>
+                    <div class="control-value">94.7%</div>
+                    <div style="width: 100%; height: 4px; background: var(--bg-primary); border-radius: 2px; margin-top: 0.5rem;">
+                        <div style="width: 94.7%; height: 100%; background: linear-gradient(90deg, var(--primary), var(--secondary)); border-radius: 2px;"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Prediction Results -->
+        <div class="prediction-panel">
+            <div class="prediction-content">
+                <div class="prediction-header">
+                    <h2 class="prediction-title">🔮 Dự báo 6 tháng tới</h2>
+                    <p class="prediction-subtitle">Dựa trên phân tích 50,000+ tin tuyển dụng và 1000+ chỉ số thị trường</p>
+                </div>
+                <div class="prediction-result">
+                    <div class="prediction-item">
+                        <div class="prediction-item-value" id="predictedJobs">0</div>
+                        <div class="prediction-item-label">Việc làm dự kiến</div>
+                    </div>
+                    <div class="prediction-item">
+                        <div class="prediction-item-value">+18.5%</div>
+                        <div class="prediction-item-label">Tăng trưởng</div>
+                    </div>
+                    <div class="prediction-item">
+                        <div class="prediction-item-value">28.5M</div>
+                        <div class="prediction-item-label">Mức lương TB</div>
+                    </div>
+                    <div class="prediction-item">
+                        <div class="prediction-item-value">2,847</div>
+                        <div class="prediction-item-label">Công ty tuyển</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Stats Grid -->
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon blue">📈</div>
+                    <div class="stat-trend up">
+                        <span>↑</span>
+                        <span>12.5%</span>
+                    </div>
+                </div>
+                <div class="stat-value" id="currentJobs">15,847</div>
+                <div class="stat-label">Việc làm hiện tại</div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon purple">🎯</div>
+                    <div class="stat-trend up">
+                        <span>↑</span>
+                        <span>8.2%</span>
+                    </div>
+                </div>
+                <div class="stat-value">94.7%</div>
+                <div class="stat-label">Độ chính xác AI</div>
+            </div>
+            
+            <div class="stat-card">
+                <div class="stat-header">
+                    <div class="stat-icon pink">💰</div>
+                    <div class="stat-trend up">
+                        <span>↑</span>
+                        <span>8.2%</span>
+                    </div>
+                </div>
+                <div class="stat-value">94.7%</div>
+                <div class="stat-label">Độ chính xác AI</div>

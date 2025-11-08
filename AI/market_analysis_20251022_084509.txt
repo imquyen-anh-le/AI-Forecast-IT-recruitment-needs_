@@ -1,0 +1,32 @@
+PHÂN TÍCH THỊ TRƯỜNG CNTT VIỆT NAM
+==================================================
+Thời gian: 2025-10-22 08:45:09
+Tổng số job: 4609
+
+TOP KỸ NĂNG ĐANG HOT:
+  AI/ML: 254 (5.5%)
+  Java: 164 (3.6%)
+  Frontend: 163 (3.5%)
+  JavaScript: 151 (3.3%)
+  Backend: 131 (2.8%)
+  Mobile: 119 (2.6%)
+  Fullstack: 100 (2.2%)
+  DevOps: 86 (1.9%)
+  .NET: 82 (1.8%)
+  Data: 60 (1.3%)
+  Python: 52 (1.1%)
+  PHP: 50 (1.1%)
+
+PHÂN BỐ VỊ TRÍ:
+  Other: 1739 (37.7%)
+  Design: 959 (20.8%)
+  Sales/Business: 465 (10.1%)
+  Business Analyst: 243 (5.3%)
+  Data Roles: 225 (4.9%)
+  QA/Tester: 198 (4.3%)
+  Project Management: 138 (3.0%)
+  Backend Developer: 129 (2.8%)
+  Game Development: 127 (2.8%)
+  Fullstack Developer: 97 (2.1%)
+  Mobile Developer: 74 (1.6%)
+  Frontend Developer: 69 (1.5%)
